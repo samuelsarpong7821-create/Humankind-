@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HumanKind | Where Help Meets Humanity</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 15px;
+}
+
+button {
+  padding: 15px 30px;
+  margin-top: 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #f9a826;
+  color: black;
+  cursor: pointer;
+}
+
+section {
+  padding: 70px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>HumanKind</h1>
+  <p>You don’t have to struggle alone.</p>
+  <button onclick="scrollDown()">Start Here</button>
+</header>
+
+<section>
+  <h2>What Is HumanKind?</h2>
+  <p>
+  A global human support network connecting people who need help
+  with people who can offer skills, time, mentorship, and care.
+  </p>
+</section>
+
+<section>
+  <h2>How It Works</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Need Help?</h3>
+      <p>Career advice, emotional support, guidance, food resources — post your need.</p>
+    </div>
+    <div class="card">
+      <h3>Offer Help</h3>
+      <p>Share your skills. Mentor someone. Be someone’s breakthrough.</p>
+    </div>
+    <div class="card">
+      <h3>Connect</h3>
+      <p>We bring people together safely and respectfully.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Why This Matters</h2>
+  <p>
+  Millions suffer in silence. A small act of support can change
+  the direction of a life forever.
+  </p>
+</section>
+
+<section>
+  <h2>Join the Movement</h2>
+  <p>This is just the beginning.</p>
+  <button>Community Launching Soon</button>
+</section>
+
+<footer>
+  © 2026 HumanKind | Strength in Shared Humanity
+</footer>
+
+<script>
+function scrollDown() {
+  window.scrollTo({ top: window.innerHeight, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
